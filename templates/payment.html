@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Payment</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body class="bg">
+
+<div class="card">
+
+<h2>Payment Details</h2>
+
+<form method="POST">
+
+<select name="method">
+<option>UPI</option>
+<option>Card</option>
+<option>Cash on Delivery</option>
+</select>
+
+<input type="text" name="address" placeholder="Enter Delivery Address" required>
+
+<input type="text" name="contact" placeholder="Enter Contact Number" required>
+
+<button type="submit">Pay Now</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
