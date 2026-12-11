@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Buy Products</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body class="bg">
+
+<div class="card">
+
+<img src="{{ url_for('static', filename='images/skincare.png') }}" class="top-image">
+
+<h2>Recommended Products</h2>
+
+<!-- Product List -->
+<div class="product-box">
+    <p>Cleanser - ₹300</p>
+</div>
+
+<div class="product-box">
+    <p>Serum - ₹500</p>
+</div>
+
+<div class="product-box">
+    <p>Moisturizer - ₹400</p>
+</div>
+
+<hr>
+
+<h3>Total Price: ₹1200</h3>
+
+<!-- Proceed Button -->
+<a href="/payment">
+    <button>Proceed to Payment</button>
+</a>
+
+<br>
+<a href="/">Back</a>
+
+</div>
+
+</body>
+</html>
