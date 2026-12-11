@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Home</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body class="bg">
+
+<div class="card">
+
+<h2>Welcome {{ user }}</h2>
+
+<form action="/result" method="POST">
+
+<select name="skin_type">
+<option>Oily</option>
+<option>Dry</option>
+<option>Combination</option>
+</select>
+
+<select name="concern">
+<option>Acne</option>
+<option>Dull</option>
+<option>Normal</option>
+</select>
+
+<button type="submit">Get Recommendation</button>
+
+</form>
+
+<div class="product-images">
+<img src="{{ url_for('static', filename='images/cleanser.png') }}" class="product-img">
+<img src="{{ url_for('static', filename='images/serum.png') }}" class="product-img">
+<img src="{{ url_for('static', filename='images/moisturizer.png') }}" class="product-img">
+</div>
+
+<a href="/logout">Logout</a>
+
+</div>
+
+</body>
+</html>
